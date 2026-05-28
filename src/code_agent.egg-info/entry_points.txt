@@ -1,0 +1,2 @@
+[console_scripts]
+code-agent = code_agent.main:main

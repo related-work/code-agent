@@ -1,0 +1,31 @@
+[project]
+name = "code-agent"
+version = "0.1.0"
+description = "A small code agent built step by step."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "langgraph==1.1.9",
+    "langchain-core>=1.0.0,<2.0.0",
+    "langchain-openai>=1.0.0,<2.0.0",
+    "langchain-mcp-adapters==0.2.2",
+    "prompt-toolkit>=3.0.0,<4.0.0",
+    "pyyaml>=6.0",
+    "tomli>=2.0; python_version < '3.11'",
+    "fastapi>=0.109.0",
+    "uvicorn>=0.27.0",
+    "aiosqlite>=0.20.0",
+]
+
+[project.scripts]
+code-agent = "code_agent.main:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

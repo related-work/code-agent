@@ -1,0 +1,9 @@
+langgraph==1.1.9
+langchain-core<2.0.0,>=1.0.0
+langchain-openai<2.0.0,>=1.0.0
+langchain-mcp-adapters==0.2.2
+prompt-toolkit<4.0.0,>=3.0.0
+pyyaml>=6.0
+
+[:python_version < "3.11"]
+tomli>=2.0
